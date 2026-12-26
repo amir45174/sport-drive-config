@@ -1,1 +1,21 @@
-
+{
+  "game": "SPORT DRIVE",
+  "config_version": 1,
+  "servers": {
+    "primary": "",
+    "backup": "",
+    "multiplayer": "",
+    "content": ""
+  },
+  "maintenance": false,
+  "message": "به SPORT DRIVE خوش آمدید",
+  "latest_version": "3.0",
+  "minimum_version": "3.0",
+  "update_url": "",
+  "features": {
+    "online": false,
+    "events": true,
+    "news": true,
+    "leaderboard": false
+  }
+}
